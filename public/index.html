@@ -6,7 +6,7 @@
   <title>ModelTrain Analytics | Every game teaches us something</title>
   <meta name="description" content="ModelTrain Analytics is the research home of ModelTrain: methodology, technology and evaluation principles for transparent sports forecasting.">
   <link rel="canonical" href="https://modeltrainanalytics.com/">
-  <meta name="theme-color" content="#101916">
+  <meta name="theme-color" content="#53c99b">
   <link rel="icon" href="/logo.svg" type="image/svg+xml">
   <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -20,100 +20,73 @@
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="ModelTrain Analytics wordmark with the tagline Every game teaches us something.">
   <meta name="twitter:card" content="summary_large_image">
+  <link rel="preload" href="/fonts/barlow-condensed-800.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/style.css">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
-  <header>
+  <header class="green">
     <a class="brand" href="/">
-      <img src="/logo.svg" width="46" height="46" alt="">
-      <span>MODEL<em>TRAIN</em><small>ANALYTICS</small></span>
+      <svg viewBox="0 0 64 64" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"><path d="M9 42V15H23V42H55V31L45 23H23M43 23V14H49V27M7 42H57V48H7Z"/><circle cx="17" cy="53" r="5"/><circle cx="45" cy="53" r="5"/><path d="M27 35L34 28L40 33L47 27"/></g></svg>
+      <span>MODELTRAIN <span>Analytics</span></span>
     </a>
     <nav aria-label="Main navigation">
       <a href="#engine">Engine</a>
       <a href="#methodology">Methodology</a>
       <a href="#research">Research</a>
-      <a href="https://modeltrainsports.com">Sports ↗</a>
+      <a href="https://modeltrainsports.com">Sports</a>
     </nav>
   </header>
 
   <main id="main">
-    <section class="hero">
-      <div class="eyebrow">Independent sports intelligence / 001</div>
-      <h1>Every game teaches us <em>something.</em></h1>
-      <p class="lead">ModelTrain Analytics is building transparent sports forecasting technology around statistical modeling, game simulation and measurable performance.</p>
-      <div class="actions">
-        <a class="button" href="https://modeltrainsports.com">Explore ModelTrain Sports ↗</a>
-        <a class="button secondary" href="#methodology">Our approach</a>
-      </div>
+    <section class="hero green">
+      <h1>Every game teaches us something.</h1>
+      <p class="lead">We are building sports forecasts you can check: a statistical model, simulated games, and every result measured.</p>
     </section>
 
-    <section id="engine">
-      <div class="eyebrow">The engine</div>
-      <h2>Meet ModelTrain Core.</h2>
-      <div class="panel">
-        <p class="notice">In development — no trained production model is currently published.</p>
-        <p>ModelTrain Core is our planned prediction engine. It will turn historical and pregame data into versioned probabilistic forecasts, then evaluate those forecasts against actual results.</p>
-        <div class="grid">
-          <div>
-            <div class="metric">01</div>
-            <h3>Ingest</h3>
-            <p>Timestamped, validated sports data.</p>
-          </div>
-          <div>
-            <div class="metric">02</div>
-            <h3>Train &amp; simulate</h3>
-            <p>Chronological validation and reproducible simulations.</p>
-          </div>
-          <div>
-            <div class="metric">03</div>
-            <h3>Evaluate</h3>
-            <p>Calibration, scoring and controlled retraining.</p>
-          </div>
+    <section class="carbon" id="methodology">
+      <h2 class="sr-only">Methodology</h2>
+      <div class="three">
+        <div>
+          <h3>Before the game</h3>
+          <p>Use only information that was available before the forecast was issued.</p>
+        </div>
+        <div>
+          <h3>The forecast</h3>
+          <p>Publish a probability, never a guarantee.</p>
+        </div>
+        <div>
+          <h3>After the final</h3>
+          <p>Score every eligible forecast, misses included, against a clear baseline.</p>
         </div>
       </div>
     </section>
 
-    <section id="methodology">
-      <div class="eyebrow">Research principles</div>
-      <h2>Evidence before claims.</h2>
-      <div class="grid">
-        <article class="panel">
-          <h3>Data integrity</h3>
-          <p>Use only information available before a forecast was issued.</p>
-        </article>
-        <article class="panel">
-          <h3>Transparent uncertainty</h3>
-          <p>Publish probabilities rather than guarantees.</p>
-        </article>
-        <article class="panel">
-          <h3>Accountability</h3>
-          <p>Measure all eligible predictions, including misses, against clear baselines.</p>
-        </article>
+    <section class="green" id="engine">
+      <div class="pair">
+        <h2>ModelTrain Core</h2>
+        <div>
+          <p>ModelTrain Core is our planned prediction engine. It will take historical and pregame data, train in date order, simulate each game, and publish a versioned probability. Then it will be scored on what happened, and retrained only when a new version tests better.</p>
+          <p><strong>It is in development. No trained model is published yet.</strong></p>
+          <a class="button" href="https://modeltrainsports.com/#simulator">Try the hockey simulator</a>
+        </div>
       </div>
     </section>
 
-    <section id="research">
-      <h2>Research roadmap</h2>
-      <div class="panel">
-        <table>
-          <thead>
-            <tr><th scope="col">Milestone</th><th scope="col">Status</th></tr>
-          </thead>
-          <tbody>
-            <tr><td>Brand and web foundation</td><td>Initial release</td></tr>
-            <tr><td>Historical data pipeline</td><td>Planned</td></tr>
-            <tr><td>Baseline and validation</td><td>Planned</td></tr>
-            <tr><td>Public forecast archive</td><td>Planned</td></tr>
-          </tbody>
-        </table>
-      </div>
+    <section class="forest roadmap" id="research">
+      <h2>Where we are</h2>
+      <ul>
+        <li class="done">Brand and web foundation <span>Initial release</span></li>
+        <li>Historical data pipeline <span>Planned</span></li>
+        <li>Baseline and validation <span>Planned</span></li>
+        <li>Public forecast archive <span>Planned</span></li>
+      </ul>
     </section>
   </main>
 
-  <footer>
-    ModelTrain Analytics · Every game teaches us something.
-    <p>Informational and educational use only. No guaranteed outcomes. Technology roadmap is subject to change.</p>
+  <footer class="forest">
+    <strong>Every game teaches us something.</strong>
+    <p>Informational and educational use only. No guaranteed outcomes. The roadmap may change.</p>
   </footer>
 </body>
 </html>
