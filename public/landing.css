@@ -1,0 +1,163 @@
+/* Landing page pieces used only on modeltrainanalytics.com. style.css is shared with modeltrainsports, so these stay here.
+   The play block copies the tracker board (ui.js in the modeltrain repository). */
+
+.hero h1 {
+  font-size: clamp(66px, 11.4vw, 196px);
+}
+
+.hero .under {
+  font-weight: 600;
+}
+
+.example > .note {
+  margin-top: 6px;
+}
+
+.split {
+  display: flex;
+  min-height: 170px;
+  margin: 22px calc(-1 * var(--gutter)) 0;
+}
+
+.split > div {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 9px;
+  min-width: 0;
+  padding: 14px 12px;
+}
+
+/* Illustrative share, matching the made-up example. */
+.split .pick {
+  width: 75%;
+  padding-left: var(--gutter);
+  background: var(--green);
+  color: var(--carbon);
+}
+
+.split .other {
+  width: 25%;
+  justify-content: flex-end;
+  background: var(--forest);
+}
+
+.split small {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.split strong {
+  font: 800 clamp(54px, 9vw, 130px)/0.92 var(--display);
+}
+
+.split .other strong {
+  font-weight: 700;
+  font-size: clamp(15px, 5vw, 44px);
+}
+
+.strip {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding-top: 12px;
+}
+
+.odds,
+.units {
+  font: 700 clamp(28px, 2.6vw, 36px)/1 var(--display);
+}
+
+.units {
+  font-weight: 800;
+  font-size: clamp(34px, 3.2vw, 44px);
+  color: var(--green);
+}
+
+.meta {
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.35;
+}
+
+.key {
+  margin-top: 36px;
+}
+
+dl {
+  margin: 0;
+}
+
+dl > div + div {
+  margin-top: 22px;
+}
+
+dt {
+  font: 700 clamp(27px, 2.4vw, 34px)/1.1 var(--display);
+  color: var(--green);
+}
+
+dd {
+  margin: 4px 0 0;
+  max-width: 62ch;
+}
+
+.steps {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 56px;
+  margin: 24px 0 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: step;
+}
+
+.steps li {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 0 14px;
+  align-content: start;
+  padding: 18px 0 22px;
+  border-top: 2px solid var(--line);
+  counter-increment: step;
+}
+
+.steps li::before {
+  content: counter(step);
+  grid-row: span 2;
+  font: 800 clamp(32px, 3.2vw, 46px)/1.05 var(--display);
+  color: var(--green);
+}
+
+.steps li p {
+  grid-column: 2;
+  margin-top: 6px;
+}
+
+.join .button {
+  margin-top: 20px;
+}
+
+footer .links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 24px;
+}
+
+footer .links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+
+@media (min-width: 801px) {
+  .split .other strong {
+    font-size: clamp(30px, 3.2vw, 44px);
+  }
+}
+
+@media (max-width: 800px) {
+  .steps {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

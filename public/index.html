@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>ModelTrain Analytics | Every game teaches us something</title>
-  <meta name="description" content="ModelTrain Analytics is the research home of ModelTrain: methodology, technology and evaluation principles for transparent sports forecasting.">
+  <title>ModelTrain Analytics | See what winning bettors are on before the game</title>
+  <meta name="description" content="Sports bettors graded on every pregame bet we can see, and where the ones with a winning record are putting their money. Free while in beta.">
   <link rel="canonical" href="https://modeltrainanalytics.com/">
   <meta name="theme-color" content="#53c99b">
   <link rel="icon" href="/logo.svg" type="image/svg+xml">
@@ -12,8 +12,8 @@
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="ModelTrain Analytics">
-  <meta property="og:title" content="ModelTrain Analytics | Every game teaches us something">
-  <meta property="og:description" content="Methodology, technology and evaluation principles for transparent sports forecasting.">
+  <meta property="og:title" content="ModelTrain Analytics | See what winning bettors are on before the game">
+  <meta property="og:description" content="Sports bettors graded on every pregame bet we can see, and where the ones with a winning record are putting their money. Free while in beta.">
   <meta property="og:url" content="https://modeltrainanalytics.com/">
   <meta property="og:image" content="https://modeltrainanalytics.com/og-image.png">
   <meta property="og:image:width" content="1200">
@@ -22,6 +22,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="preload" href="/fonts/barlow-condensed-800.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/landing.css">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -31,62 +32,109 @@
       <span>MODELTRAIN <span>Analytics</span></span>
     </a>
     <nav aria-label="Main navigation">
-      <a href="#engine">Engine</a>
-      <a href="#methodology">Methodology</a>
-      <a href="#research">Research</a>
-      <a href="https://modeltrainsports.com">Sports</a>
+      <a href="#how">How it works</a>
+      <a href="#record">Record</a>
+      <a href="#questions">Questions</a>
+      <a href="https://app.modeltrainanalytics.com/login">Log in</a>
     </nav>
   </header>
 
   <main id="main">
     <section class="hero green">
-      <h1>Every game teaches us something.</h1>
-      <p class="lead">We are building sports forecasts you can check: a statistical model, simulated games, and every result measured.</p>
+      <h1>See what winning bettors are on before the game.</h1>
+      <p class="lead">We grade sports bettors on every pregame bet we can see, then show where the ones with a winning record are putting their money.</p>
+      <a class="button" href="https://app.modeltrainanalytics.com/signup">Join the free beta</a>
+      <p class="under">Free while we're in beta. No card needed.</p>
     </section>
 
-    <section class="carbon" id="methodology">
-      <h2 class="sr-only">Methodology</h2>
-      <div class="three">
+    <section class="carbon example" aria-labelledby="example-title">
+      <h2 id="example-title">What a play looks like</h2>
+      <p class="note">A made-up example, not a real game or a current play.</p>
+      <div class="split">
+        <div class="pick">
+          <small>Example, 7:30 PM</small>
+          <strong>Rivertown</strong>
+          <small>Lakeside vs. Rivertown</small>
+        </div>
+        <div class="other"><strong>Lakeside</strong></div>
+      </div>
+      <div class="strip">
+        <span class="odds">-115</span>
+        <span class="units">1u</span>
+        <span class="meta">Moneyline, open<br>3 sharps for, 1 against</span>
+      </div>
+      <div class="three key">
         <div>
-          <h3>Before the game</h3>
-          <p>Use only information that was available before the forecast was issued.</p>
+          <h3>The green block</h3>
+          <p>Its width is the pick's share of the money we count from winning bettors. The wider it is, the more they agree.</p>
         </div>
         <div>
-          <h3>The forecast</h3>
-          <p>Publish a probability, never a guarantee.</p>
+          <h3>The units</h3>
+          <p>How much the play risks. One unit is the same fixed amount every time, whatever size you choose.</p>
         </div>
         <div>
-          <h3>After the final</h3>
-          <p>Score every eligible forecast, misses included, against a clear baseline.</p>
+          <h3>The sharps</h3>
+          <p>Bettors with a winning record in that sport, over enough bets to count. Each play shows their records, never their names.</p>
         </div>
       </div>
     </section>
 
-    <section class="green" id="engine">
+    <section class="forest" id="beta">
       <div class="pair">
-        <h2>ModelTrain Core</h2>
+        <h2>What you get in the beta</h2>
+        <dl>
+          <div><dt>Plays</dt><dd>Recommended sides with unit sizes, posted before the game. Five a day at most, and none when nothing qualifies.</dd></div>
+          <div><dt>Leans</dt><dd>Sides with winning bettors on them that didn't clear the bar for a play.</dd></div>
+          <div><dt>The why behind each play</dt><dd>How many proven bettors are on it, their records and how big they bet.</dd></div>
+          <div><dt>History</dt><dd>Every graded play, wins and losses, with the running total.</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="carbon" id="how">
+      <h2>How it works</h2>
+      <ol class="steps">
+        <li><h3>Grade the bettors</h3><p>We rebuild each bettor's record from bets made before the game started, sport by sport. Someone good at hockey gets no credit in football.</p></li>
+        <li><h3>Check for luck</h3><p>A bettor needs at least 30 settled bets in a sport, and a return that is hard to explain by a hot streak, before we count them.</p></li>
+        <li><h3>Weigh the money</h3><p>We compare each new bet with that bettor's usual size, and count what is against a side as well as what is for it.</p></li>
+        <li><h3>Post it and grade it</h3><p>Once posted, a play keeps its side and its units never go down. After the final it goes in the record, win or lose.</p></li>
+      </ol>
+    </section>
+
+    <section class="green" id="record">
+      <div class="pair">
+        <h2>The record is public</h2>
         <div>
-          <p>ModelTrain Core is our planned prediction engine. It will take historical and pregame data, train in date order, simulate each game, and publish a versioned probability. Then it will be scored on what happened, and retrained only when a new version tests better.</p>
-          <p><strong>It is in development. No trained model is published yet.</strong></p>
-          <a class="button" href="https://modeltrainsports.com/#simulator">Try the hockey simulator</a>
+          <p>Wins, losses and the running total are on the tracker's front page, and you don't need an account to see them.</p>
+          <p>The tracker is new, so the record is still short. Read it as a log, not as proof.</p>
+          <a class="button" href="https://app.modeltrainanalytics.com/">See the record</a>
         </div>
       </div>
     </section>
 
-    <section class="forest roadmap" id="research">
-      <h2>Where we are</h2>
-      <ul>
-        <li class="done">Brand and web foundation <span>Initial release</span></li>
-        <li>Historical data pipeline <span>Planned</span></li>
-        <li>Baseline and validation <span>Planned</span></li>
-        <li>Public forecast archive <span>Planned</span></li>
-      </ul>
+    <section class="carbon" id="questions">
+      <div class="pair">
+        <h2>Questions</h2>
+        <dl>
+          <div><dt>Is it really free?</dt><dd>Yes, while we're in beta. You sign up with an email or Google account and pick a username. We don't ask for a card.</dd></div>
+          <div><dt>Which sports?</dt><dd>Plays cover sports such as the NBA, NFL, NHL, MLB and college football and basketball, when they're in season.</dd></div>
+          <div><dt>Can I place bets here?</dt><dd>No. We don't take bets or hold money. The tracker is research, and what you do with it is up to you.</dd></div>
+          <div><dt>Will I win?</dt><dd>Nobody can promise that. Winning bettors lose often, and so will these plays.</dd></div>
+          <div><dt>What else is ModelTrain building?</dt><dd>ModelTrain Core, our own forecasting model. It is in development and nothing on the tracker comes from it. You can try a simple hockey simulator at <a href="https://modeltrainsports.com/#simulator">ModelTrain Sports</a>.</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="green join">
+      <h2>Join the free beta</h2>
+      <a class="button" href="https://app.modeltrainanalytics.com/signup">Create your account</a>
     </section>
   </main>
 
   <footer class="forest">
     <strong>Every game teaches us something.</strong>
-    <p>Informational and educational use only. No guaranteed outcomes. The roadmap may change.</p>
+    <p>Independent research for adults 18 and over. Not betting advice, and past results don't predict future ones.</p>
+    <p class="links"><a href="https://app.modeltrainanalytics.com/terms">Terms</a> <a href="https://app.modeltrainanalytics.com/privacy">Privacy</a> <a href="https://modeltrainsports.com">ModelTrain Sports</a></p>
   </footer>
 </body>
 </html>
